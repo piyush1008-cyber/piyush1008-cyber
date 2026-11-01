@@ -1,6 +1,6 @@
 <!-- Animated typing header -->
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=7AA2F7&center=true&vCenter=true&width=500&lines=Hi+there,+I'm+Peeyoosh+Kangle!+%F0%9F%91%8B;B.Tech+CSE+Student;AI%2FML+%26+Data+Engineering+Enthusiast;Full+Stack+Web+Developer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=7AA2F7&center=true&vCenter=true&width=500&lines=Hi+there,+I'm+Peeyoosh+Kangle!+%F0%9F%91%8B;B.Tech+CSE+Student;Backend+%26+Distributed+Systems;AI%2FML+%26+Data+Science+Engineer" alt="Typing SVG" />
 </h1>
 
 <div align="center">
@@ -14,10 +14,10 @@
 <br>
 
 ### 👨‍💻 About Me
-- 🎓 I'm currently studying B.Tech in Computer Science and Engineering.
-- 🔭 I’m passionate about **Artificial Intelligence, Machine Learning, Data Engineering, and Web Development**.
-- 🌱 I’m currently learning advanced topics in **Machine Learning and Data Engineering**.
-- 💡 I love building projects that solve real-world problems.
+- 🎓 B.Tech in Computer Science and Engineering.
+- 🔭 Focusing on **Backend Engineering, Distributed Systems, Data Science, and Machine Learning**.
+- ⚡ Experienced building production REST APIs, concurrency primitives, cryptographic tools, and predictive ML pipelines.
+- 💡 Core Stack: **Python (FastAPI, Scikit-learn, Pandas, SQLAlchemy), C++ (DSA), SQLite/PostgreSQL, Redis, Docker, Git**.
 - 📫 How to reach me: [piyushkangle@gmail.com](mailto:piyushkangle@gmail.com)
 - 📝 Check out my portfolio: [piyush1008-cyber.github.io/portfolio](https://piyush1008-cyber.github.io/portfolio/)
 
@@ -27,13 +27,53 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,java,html,css,js,flask,postgres,docker,aws,git,github,linux,vscode,mysql&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=python,cpp,postgres,redis,docker,aws,git,github,linux,fastapi,flask,vscode,mysql&theme=dark" />
   </a>
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Jupyter-F37626.svg?style=for-the-badge&logo=Jupyter&logoColor=white" alt="Jupyter" />
   <img src="https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
+  <img src="https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white" alt="numpy" />
+  <img src="https://img.shields.io/badge/FastAPI-009688.svg?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
 </p>
+
+<br>
+
+### 🌟 Flagship Projects & Engineering Portfolio
+
+#### 🚀 Backend & Distributed Systems
+| Repository | Tech Stack | Highlights |
+|---|---|---|
+| [**url-shortener-api**](https://github.com/piyush1008-cyber/url-shortener-api) | FastAPI, Base62, SQLAlchemy, Docker | 10k+ req/sec URL shortening, telemetry analytics, Pytest 8/8 passed |
+| [**jwt-auth-service**](https://github.com/piyush1008-cyber/jwt-auth-service) | FastAPI, bcrypt, JWT, RBAC | Refresh token rotation, cryptographic UUID jti validation, Pytest 7/7 passed |
+| [**rate-limiter-redis**](https://github.com/piyush1008-cyber/rate-limiter-redis) | FastAPI, Redis, ASGI Middleware | Token Bucket & Sliding Window Log algorithms, Pytest 3/3 passed |
+| [**webhook-delivery-engine**](https://github.com/piyush1008-cyber/webhook-delivery-engine) | Python, HMAC-SHA256, HTTPX | Exponential backoff retries with jitter, Dead Letter Queue (DLQ), Pytest 5/5 passed |
+| [**py-task-queue**](https://github.com/piyush1008-cyber/py-task-queue) | Python, Heapq, ThreadPool | Binary min-heap priority scheduling, delayed tasks, Pytest 4/4 passed |
+| [**fastapi-websocket-chat**](https://github.com/piyush1008-cyber/fastapi-websocket-chat) | FastAPI, WebSockets, HTML5 | Full-duplex room broadcasting, connection lifecycle manager, Pytest 3/3 passed |
+| [**mini-redis-py**](https://github.com/piyush1008-cyber/mini-redis-py) | Pure Python, Sockets | In-memory KV cache with TTL eviction, Strings, Hashes, Lists, Pytest 5/5 passed |
+| [**job-tracker-dashboard**](https://github.com/piyush1008-cyber/job-tracker-dashboard) | FastAPI, SQLite, Pydantic | Recruitment lifecycle state machine (`Applied` &rarr; `OA` &rarr; `Tech` &rarr; `Offer`) |
+
+#### 🧠 Machine Learning & Data Science
+| Repository | Tech Stack | Highlights |
+|---|---|---|
+| [**customer-churn-prediction**](https://github.com/piyush1008-cyber/customer-churn-prediction) | Scikit-learn, SMOTE, Pandas | 0.9427 ROC-AUC telecom churn classifier with 10 diagnostic plots |
+| [**ai-resume-matcher**](https://github.com/piyush1008-cyber/ai-resume-matcher) | NLP, TF-IDF, Cosine Similarity | Candidate-to-JD fit scorer, 150+ skills taxonomy, gap analysis recommendations |
+| [**house-price-prediction**](https://github.com/piyush1008-cyber/house-price-prediction) | Scikit-learn, Gradient Boosting | California housing automated valuation model, $R^2=0.8176$ |
+| [**sentiment-analysis-nlp**](https://github.com/piyush1008-cyber/sentiment-analysis-nlp) | Scikit-learn, TF-IDF n-grams | Customer review sentiment classification, 92.4% test accuracy |
+| [**eda-insights-toolkit**](https://github.com/piyush1008-cyber/eda-insights-toolkit) | Pandas, NumPy | Automated dataset profiling, missingness audits, responsive HTML dashboards |
+| [**cnn-image-classifier**](https://github.com/piyush1008-cyber/cnn-image-classifier) | NumPy, Deep Learning | 2D Spatial Convolution (`Conv2D`), max-pooling, confusion matrix diagnostics |
+
+#### 🛡️ Systems, Security & Developer Tools
+| Repository | Tech Stack | Highlights |
+|---|---|---|
+| [**placement-dsa-mastery**](https://github.com/piyush1008-cyber/placement-dsa-mastery) | C++17, Python 3.12 | 150+ LeetCode solutions (DP, Graphs, Trees, Heaps) with complexity analysis |
+| [**pass-vault-cli**](https://github.com/piyush1008-cyber/pass-vault-cli) | Cryptography, AES-256-GCM | Authenticated symmetric encryption, PBKDF2 (600k rounds), password entropy audit |
+| [**log-monitor-daemon**](https://github.com/piyush1008-cyber/log-monitor-daemon) | Python, Regex, Observability | Sliding-window anomaly detector, 5xx spike alerts, suspicious path probe guard |
+| [**db-migration-tool**](https://github.com/piyush1008-cyber/db-migration-tool) | Python, SQLite, Hashlib | Transactional schema upgrades, safe rollbacks, SHA-256 cryptographic tamper check |
+| [**markdown-site-generator**](https://github.com/piyush1008-cyber/markdown-site-generator) | Python, Jinja2 | Markdown SSG with frontmatter, TOC generator, tag taxonomy, RSS 2.0 |
+| [**container-port-scanner**](https://github.com/piyush1008-cyber/container-port-scanner) | Python, Sockets, Concurrency | Multithreaded TCP handshake scanner with live service banner grabbing |
+| [**ecommerce-scraper-pipeline**](https://github.com/piyush1008-cyber/ecommerce-scraper-pipeline) | BeautifulSoup4, SQLite | E-commerce web catalog scraper, price sanitizer, SQLite deduplication |
+| [**task-cli-py**](https://github.com/piyush1008-cyber/task-cli-py) | Python, OOP, JSON | Modular CLI task manager, priority filtering, productivity tracker |
 
 <br>
 
@@ -59,52 +99,10 @@
 
 <br>
 
-### 🌟 Featured Projects
-
-<p align="center">
-  <a href="https://github.com/piyush1008-cyber/customer-churn-prediction">
-    <img src="https://github-readme-stats-anuraghazra1.vercel.app/api/pin/?username=piyush1008-cyber&repo=customer-churn-prediction&theme=tokyonight&show_icons=true" alt="Customer Churn Prediction" />
-  </a>
-  <a href="https://github.com/piyush1008-cyber/url-shortener-api">
-    <img src="https://github-readme-stats-anuraghazra1.vercel.app/api/pin/?username=piyush1008-cyber&repo=url-shortener-api&theme=tokyonight&show_icons=true" alt="URL Shortener API" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/piyush1008-cyber/jwt-auth-service">
-    <img src="https://github-readme-stats-anuraghazra1.vercel.app/api/pin/?username=piyush1008-cyber&repo=jwt-auth-service&theme=tokyonight&show_icons=true" alt="JWT Auth Service" />
-  </a>
-  <a href="https://github.com/piyush1008-cyber/house-price-prediction">
-    <img src="https://github-readme-stats-anuraghazra1.vercel.app/api/pin/?username=piyush1008-cyber&repo=house-price-prediction&theme=tokyonight&show_icons=true" alt="House Price Prediction" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/piyush1008-cyber/placement-dsa-mastery">
-    <img src="https://github-readme-stats-anuraghazra1.vercel.app/api/pin/?username=piyush1008-cyber&repo=placement-dsa-mastery&theme=tokyonight&show_icons=true" alt="Placement DSA Mastery" />
-  </a>
-  <a href="https://github.com/piyush1008-cyber/CyberShield">
-    <img src="https://github-readme-stats-anuraghazra1.vercel.app/api/pin/?username=piyush1008-cyber&repo=CyberShield&theme=tokyonight&show_icons=true" alt="CyberShield" />
-  </a>
-</p>
-
-<br>
-
 ### 📈 Activity Graph
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=piyush1008-cyber&bg_color=1a1b27&color=7AA2F7&line=7AA2F7&point=f7768e&area=true&hide_border=true" alt="Activity Graph" />
-</p>
-
-<br>
-
-### 🐍 Contribution Snake
-
-<p align="center">
-  <!-- Note: Requires GitHub action to generate the SVGs -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/piyush1008-cyber/piyush1008-cyber/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/piyush1008-cyber/piyush1008-cyber/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/piyush1008-cyber/piyush1008-cyber/output/github-contribution-grid-snake.svg">
-  </picture>
 </p>
 
 <br>
