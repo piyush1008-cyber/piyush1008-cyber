@@ -62,16 +62,27 @@
 ### 🌟 Featured Projects
 
 <p align="center">
-  <a href="https://github.com/piyush1008-cyber/jarvis-voice-assistant">
-    <img src="https://github-readme-stats-anuraghazra1.vercel.app/api/pin/?username=piyush1008-cyber&repo=jarvis-voice-assistant&theme=tokyonight&show_icons=true" alt="Jarvis Voice Assistant" />
+  <a href="https://github.com/piyush1008-cyber/customer-churn-prediction">
+    <img src="https://github-readme-stats-anuraghazra1.vercel.app/api/pin/?username=piyush1008-cyber&repo=customer-churn-prediction&theme=tokyonight&show_icons=true" alt="Customer Churn Prediction" />
   </a>
-  <a href="https://github.com/piyush1008-cyber/portfolio">
-    <img src="https://github-readme-stats-anuraghazra1.vercel.app/api/pin/?username=piyush1008-cyber&repo=portfolio&theme=tokyonight&show_icons=true" alt="Portfolio" />
+  <a href="https://github.com/piyush1008-cyber/url-shortener-api">
+    <img src="https://github-readme-stats-anuraghazra1.vercel.app/api/pin/?username=piyush1008-cyber&repo=url-shortener-api&theme=tokyonight&show_icons=true" alt="URL Shortener API" />
   </a>
 </p>
 <p align="center">
-  <a href="https://github.com/piyush1008-cyber/crop-recommendation">
-    <img src="https://github-readme-stats-anuraghazra1.vercel.app/api/pin/?username=piyush1008-cyber&repo=crop-recommendation&theme=tokyonight&show_icons=true" alt="Crop Recommendation" />
+  <a href="https://github.com/piyush1008-cyber/jwt-auth-service">
+    <img src="https://github-readme-stats-anuraghazra1.vercel.app/api/pin/?username=piyush1008-cyber&repo=jwt-auth-service&theme=tokyonight&show_icons=true" alt="JWT Auth Service" />
+  </a>
+  <a href="https://github.com/piyush1008-cyber/house-price-prediction">
+    <img src="https://github-readme-stats-anuraghazra1.vercel.app/api/pin/?username=piyush1008-cyber&repo=house-price-prediction&theme=tokyonight&show_icons=true" alt="House Price Prediction" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/piyush1008-cyber/placement-dsa-mastery">
+    <img src="https://github-readme-stats-anuraghazra1.vercel.app/api/pin/?username=piyush1008-cyber&repo=placement-dsa-mastery&theme=tokyonight&show_icons=true" alt="Placement DSA Mastery" />
+  </a>
+  <a href="https://github.com/piyush1008-cyber/CyberShield">
+    <img src="https://github-readme-stats-anuraghazra1.vercel.app/api/pin/?username=piyush1008-cyber&repo=CyberShield&theme=tokyonight&show_icons=true" alt="CyberShield" />
   </a>
 </p>
 
