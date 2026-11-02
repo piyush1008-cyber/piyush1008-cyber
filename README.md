@@ -20,6 +20,7 @@
 - 💡 Core Stack: **Python (FastAPI, Scikit-learn, Pandas, SQLAlchemy), C++ (DSA), SQLite/PostgreSQL, Redis, Docker, Git**.
 - 📫 How to reach me: [piyushkangle@gmail.com](mailto:piyushkangle@gmail.com)
 - 📝 Check out my portfolio: [piyush1008-cyber.github.io/portfolio](https://piyush1008-cyber.github.io/portfolio/)
+- 🏆 **Open-Source Recognition:** [**CyberShield**](https://github.com/piyush1008-cyber/CyberShield) selected for the [**XERJ Corpus Hub**](https://github.com/xerj-org/xerj) as a verified reference architecture for AI coding agents.
 
 <br>
 
