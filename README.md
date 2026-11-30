@@ -20,6 +20,7 @@
 - 💡 Core Stack: **Python (FastAPI, Scikit-learn, Pandas, SQLAlchemy), C++ (DSA), SQLite/PostgreSQL, Redis, Docker, Git**.
 - 📫 How to reach me: [piyushkangle@gmail.com](mailto:piyushkangle@gmail.com)
 - 📝 Check out my portfolio: [piyush1008-cyber.github.io/portfolio](https://piyush1008-cyber.github.io/portfolio/)
+- 🌐 **Live Interactive Apps:** [CyberShield Portal](https://piyush1008-cyber.github.io/portfolio/cybershield.html) · [Customer Churn AI (0.9427 ROC-AUC)](https://piyush1008-cyber.github.io/portfolio/churn-predictor.html) · [AI Resume & JD Matcher](https://piyush1008-cyber.github.io/portfolio/ai-resume-matcher.html)
 - 🏆 **Open-Source Recognition:** [**CyberShield**](https://github.com/piyush1008-cyber/CyberShield) selected for the [**XERJ Corpus Hub**](https://github.com/xerj-org/xerj) as a verified reference architecture for AI coding agents.
 
 <br>
@@ -42,9 +43,11 @@
 
 ### 🌟 Flagship Projects & Engineering Portfolio
 
-#### 🚀 Backend & Distributed Systems
+#### 🚀 Full-Stack, Backend & Distributed Systems
 | Repository | Tech Stack | Highlights |
 |---|---|---|
+| [**CyberShield**](https://github.com/piyush1008-cyber/CyberShield) | React 19, Node.js, MongoDB | [**Live App ↗**](https://piyush1008-cyber.github.io/portfolio/cybershield.html) · RBAC, Section 65B SHA-256 hashing, indexed in **XERJ Corpus Hub** |
+| [**hotel-ordering-system**](https://github.com/piyush1008-cyber/hotel-ordering-system) | React, TypeScript, Socket.io | Real-time hospitality ordering, Kitchen Display (KDS), Haversine geo-fencing, 29/29 tests passed |
 | [**url-shortener-api**](https://github.com/piyush1008-cyber/url-shortener-api) | FastAPI, Base62, SQLAlchemy, Docker | 10k+ req/sec URL shortening, telemetry analytics, Pytest 8/8 passed |
 | [**jwt-auth-service**](https://github.com/piyush1008-cyber/jwt-auth-service) | FastAPI, bcrypt, JWT, RBAC | Refresh token rotation, cryptographic UUID jti validation, Pytest 7/7 passed |
 | [**rate-limiter-redis**](https://github.com/piyush1008-cyber/rate-limiter-redis) | FastAPI, Redis, ASGI Middleware | Token Bucket & Sliding Window Log algorithms, Pytest 3/3 passed |
@@ -57,8 +60,8 @@
 #### 🧠 Machine Learning & Data Science
 | Repository | Tech Stack | Highlights |
 |---|---|---|
-| [**customer-churn-prediction**](https://github.com/piyush1008-cyber/customer-churn-prediction) | Scikit-learn, SMOTE, Pandas | 0.9427 ROC-AUC telecom churn classifier with 10 diagnostic plots |
-| [**ai-resume-matcher**](https://github.com/piyush1008-cyber/ai-resume-matcher) | NLP, TF-IDF, Cosine Similarity | Candidate-to-JD fit scorer, 150+ skills taxonomy, gap analysis recommendations |
+| [**customer-churn-prediction**](https://github.com/piyush1008-cyber/customer-churn-prediction) | Scikit-learn, SMOTE, Pandas | [**Live Simulator ↗**](https://piyush1008-cyber.github.io/portfolio/churn-predictor.html) · 0.9427 ROC-AUC telecom churn classifier with 10 diagnostic plots |
+| [**ai-resume-matcher**](https://github.com/piyush1008-cyber/ai-resume-matcher) | NLP, TF-IDF, Cosine Similarity | [**Live Analyzer ↗**](https://piyush1008-cyber.github.io/portfolio/ai-resume-matcher.html) · Candidate-to-JD fit scorer, 46 canonical skills taxonomy, gap analysis |
 | [**house-price-prediction**](https://github.com/piyush1008-cyber/house-price-prediction) | Scikit-learn, Gradient Boosting | California housing automated valuation model, $R^2=0.8176$ |
 | [**sentiment-analysis-nlp**](https://github.com/piyush1008-cyber/sentiment-analysis-nlp) | Scikit-learn, TF-IDF n-grams | Customer review sentiment classification, 92.4% test accuracy |
 | [**eda-insights-toolkit**](https://github.com/piyush1008-cyber/eda-insights-toolkit) | Pandas, NumPy | Automated dataset profiling, missingness audits, responsive HTML dashboards |
