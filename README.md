@@ -47,10 +47,11 @@
 | Repository | Tech Stack | Highlights |
 |---|---|---|
 | [**CyberShield**](https://github.com/piyush1008-cyber/CyberShield) | React 19, Node.js, MongoDB | [**Live App ↗**](https://piyush1008-cyber.github.io/portfolio/cybershield.html) · RBAC, Section 65B SHA-256 hashing, indexed in **XERJ Corpus Hub** |
-| [**hotel-ordering-system**](https://github.com/piyush1008-cyber/hotel-ordering-system) | React, TypeScript, Socket.io | Real-time hospitality ordering, Kitchen Display (KDS), Haversine geo-fencing, 29/29 tests passed |
-| [**url-shortener-api**](https://github.com/piyush1008-cyber/url-shortener-api) | FastAPI, Base62, SQLAlchemy, Docker | 10k+ req/sec URL shortening, telemetry analytics, Pytest 8/8 passed |
-| [**jwt-auth-service**](https://github.com/piyush1008-cyber/jwt-auth-service) | FastAPI, bcrypt, JWT, RBAC | Refresh token rotation, cryptographic UUID jti validation, Pytest 7/7 passed |
-| [**rate-limiter-redis**](https://github.com/piyush1008-cyber/rate-limiter-redis) | FastAPI, Redis, ASGI Middleware | Token Bucket & Sliding Window Log algorithms, Pytest 3/3 passed |
+| [**hotel-ordering-system**](https://github.com/piyush1008-cyber/hotel-ordering-system) | React, TypeScript, Socket.io | Real-time hospitality ordering, Kitchen Display (KDS), Haversine geo-fencing, CI & APK builds passing |
+| [**piyush1008-cyber-studentapp**](https://github.com/piyush1008-cyber/piyush1008-cyber-studentapp) | Java 17, Spring Boot, JPA | Role-based REST API, H2/MySQL persistence, JWT auth, 10/10 Maven integration tests |
+| [**url-shortener-api**](https://github.com/piyush1008-cyber/url-shortener-api) | FastAPI, Base62, SQLAlchemy, Docker | 10k+ req/sec URL shortening, telemetry analytics, Pytest 11/11 passed |
+| [**jwt-auth-service**](https://github.com/piyush1008-cyber/jwt-auth-service) | FastAPI, bcrypt, JWT, RBAC | Refresh token rotation & reuse revocation, `/logout-all`, Pytest 8/8 passed |
+| [**rate-limiter-redis**](https://github.com/piyush1008-cyber/rate-limiter-redis) | FastAPI, Redis, ASGI Middleware | Monotonic Token Bucket & Sliding Window Log, Pytest 5/5 passed |
 | [**webhook-delivery-engine**](https://github.com/piyush1008-cyber/webhook-delivery-engine) | Python, HMAC-SHA256, HTTPX | Exponential backoff retries with jitter, Dead Letter Queue (DLQ), Pytest 5/5 passed |
 | [**py-task-queue**](https://github.com/piyush1008-cyber/py-task-queue) | Python, Heapq, ThreadPool | Binary min-heap priority scheduling, delayed tasks, Pytest 4/4 passed |
 | [**fastapi-websocket-chat**](https://github.com/piyush1008-cyber/fastapi-websocket-chat) | FastAPI, WebSockets, HTML5 | Full-duplex room broadcasting, connection lifecycle manager, Pytest 3/3 passed |
@@ -62,6 +63,9 @@
 |---|---|---|
 | [**customer-churn-prediction**](https://github.com/piyush1008-cyber/customer-churn-prediction) | Scikit-learn, SMOTE, Pandas | [**Live Simulator ↗**](https://piyush1008-cyber.github.io/portfolio/churn-predictor.html) · 0.9427 ROC-AUC telecom churn classifier with 10 diagnostic plots |
 | [**ai-resume-matcher**](https://github.com/piyush1008-cyber/ai-resume-matcher) | NLP, TF-IDF, Cosine Similarity | [**Live Analyzer ↗**](https://piyush1008-cyber.github.io/portfolio/ai-resume-matcher.html) · Candidate-to-JD fit scorer, 46 canonical skills taxonomy, gap analysis |
+| [**jarvis-voice-assistant**](https://github.com/piyush1008-cyber/jarvis-voice-assistant) | Python, Local RAG, DeepFace, Ollama | Offline multimodal voice companion, Sentence-Transformer vector search, CI passing |
+| [**crop-recommendation**](https://github.com/piyush1008-cyber/crop-recommendation) | Scikit-learn, Random Forest, Streamlit | 22-class precision crop recommender with version-resilient model pipeline & CI |
+| [**sales-analysis-powerbi**](https://github.com/piyush1008-cyber/sales-analysis-powerbi) | Power BI, Pandas, Star Schema | Retail BI dashboard (₹21.95M net revenue, 600 orders) + automated KPI verification |
 | [**house-price-prediction**](https://github.com/piyush1008-cyber/house-price-prediction) | Scikit-learn, Gradient Boosting | California housing automated valuation model, $R^2=0.8176$ |
 | [**sentiment-analysis-nlp**](https://github.com/piyush1008-cyber/sentiment-analysis-nlp) | Scikit-learn, TF-IDF n-grams | Customer review sentiment classification, 92.4% test accuracy |
 | [**eda-insights-toolkit**](https://github.com/piyush1008-cyber/eda-insights-toolkit) | Pandas, NumPy | Automated dataset profiling, missingness audits, responsive HTML dashboards |
